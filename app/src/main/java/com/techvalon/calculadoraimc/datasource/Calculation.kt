@@ -13,7 +13,7 @@ object Calculation {
             if (weightFormatted != null && heightFormatted != null) {
                 val imc = weightFormatted / (heightFormatted/100 * heightFormatted/100)
 
-                var imcFormated = String.format("%.f", imc)
+                var imcFormated = String.format("%.2f", imc)
 
                 when {
                     imc < 18.5 -> response("IMC: $imcFormated\nAbaixo do Peso", false)
